@@ -118,7 +118,7 @@ export default function App() {
 
   if (loading) return <p role="status">Loading items…</p>;
   if (error) return <p role="alert">{error}</p>;
-
+//
   return (
     <main>
       <h1>Items</h1>
