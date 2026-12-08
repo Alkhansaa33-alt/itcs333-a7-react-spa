@@ -25,7 +25,6 @@ function ItemDetail({ item, onBack }) {
     </section>
   );
 }
-
 function AddItemForm({ onAdd }) {
   const [name, setName] = useState('');
   const [error, setError] = useState('');
